@@ -1,0 +1,11 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "dist/preload",
+    "types": ["node"],
+    "lib": ["ES2020"],
+    "moduleResolution": "node",
+    "resolveJsonModule": true
+  },
+  "include": ["preload/**/*", "shared/**/*"]
+}

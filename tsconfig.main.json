@@ -1,0 +1,11 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "dist/main",
+    "types": ["node"],
+    "lib": ["ES2020"],
+    "moduleResolution": "node",
+    "resolveJsonModule": true
+  },
+  "include": ["main/**/*", "shared/**/*"]
+}
